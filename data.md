@@ -2,7 +2,7 @@
 links will help you in gaining knowledge
 
 
-https://trustmrr.com/
+https://trustmrr.com
 
 https://razorpay.com/m/fix-my-itch/
 
